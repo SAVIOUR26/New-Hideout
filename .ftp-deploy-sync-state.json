@@ -1,0 +1,309 @@
+{
+    "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
+    "version": "1.0.0",
+    "generatedTime": 1766764562983,
+    "data": [
+        {
+            "type": "file",
+            "name": ".htaccess",
+            "size": 1731,
+            "hash": "194e1721e9a6f3911af1dea70b57425050091fe2a1f625c20266201a200a267b"
+        },
+        {
+            "type": "file",
+            "name": "39 items updated.sql",
+            "size": 7816,
+            "hash": "4b2ca30773b5834d3b4a31f29d97d6a174bcad98e3cefd17b65a422c9e826576"
+        },
+        {
+            "type": "file",
+            "name": "CLEAN_DATABASE_39_ITEMS.sql",
+            "size": 4283,
+            "hash": "6477f1507fc7e1fb6d75fdc2ecbb33ca1e418c3c267b7ff0e715243945b722b4"
+        },
+        {
+            "type": "file",
+            "name": "FIX_activate_all_items.sql",
+            "size": 434,
+            "hash": "4a9b784ca65bdf75ea1e08955679d3d7d77b9f441fd6f628aaf9a87b82695d31"
+        },
+        {
+            "type": "file",
+            "name": "MIGRATION_add_status_and_39_items.sql",
+            "size": 3866,
+            "hash": "65bcdf25b38afdc1d22bb131ff831b212bb2328151ec02e2d47084b2cee31bcd"
+        },
+        {
+            "type": "file",
+            "name": "QUICK_START.txt",
+            "size": 6412,
+            "hash": "3b487998dc589d64d6cca04afd2c9d4cfbd6190b20171a028bc681a127ce01f4"
+        },
+        {
+            "type": "folder",
+            "name": "api"
+        },
+        {
+            "type": "folder",
+            "name": "assets"
+        },
+        {
+            "type": "file",
+            "name": "complete_database_39_items_READY.sql",
+            "size": 8515,
+            "hash": "3594d99d4daafb69816c5a840863721562ad6ffccb8bf02b20700eacbf6a9541"
+        },
+        {
+            "type": "file",
+            "name": "dashboard-widget.js",
+            "size": 9330,
+            "hash": "d1765025a19665313c451a954c523e19841bdb648621a9d1d45f13776c77cabd"
+        },
+        {
+            "type": "file",
+            "name": "icon-1024.png",
+            "size": 70492,
+            "hash": "d98630b41251331d588f9be07ef26f951b70855100ba5d0f3cc52b680f2efff6"
+        },
+        {
+            "type": "file",
+            "name": "icon-512.png",
+            "size": 26654,
+            "hash": "78dc012a5a52073f0166e46e5d80e9b2562bb4198c537e731f264cb95ece4318"
+        },
+        {
+            "type": "file",
+            "name": "icon.png",
+            "size": 26654,
+            "hash": "78dc012a5a52073f0166e46e5d80e9b2562bb4198c537e731f264cb95ece4318"
+        },
+        {
+            "type": "file",
+            "name": "index.html",
+            "size": 3438,
+            "hash": "5d727db52360f1a834f06f556c1ce688eb062f4d77d73c8636ef4f5506402e4b"
+        },
+        {
+            "type": "folder",
+            "name": "js"
+        },
+        {
+            "type": "file",
+            "name": "manifest.json",
+            "size": 1052,
+            "hash": "aaea59b2bcb753fbaf975c938936a779cc3959315923cf6157e08c6059815596"
+        },
+        {
+            "type": "folder",
+            "name": "migrations"
+        },
+        {
+            "type": "file",
+            "name": "modern-checkout.js",
+            "size": 14162,
+            "hash": "d44298bb4b2fe9a866c79d186e0b1e4d2b6d57e53a5521cec747066f2d9af3d7"
+        },
+        {
+            "type": "file",
+            "name": "pos.html",
+            "size": 19701,
+            "hash": "45c7996dc0424074fb19a0584643b30a2fe331110d704533729b44ff014259e6"
+        },
+        {
+            "type": "file",
+            "name": "print-preview.html",
+            "size": 17513,
+            "hash": "d67594f9745216a737549133dfbc850365119dc25696374b5170ac13f7316079"
+        },
+        {
+            "type": "file",
+            "name": "quick-deploy.sh",
+            "size": 1075,
+            "hash": "44677efa9a1707b46c66474a32969843b33085901e8bb90f3e74aaf1cf0072c8"
+        },
+        {
+            "type": "file",
+            "name": "receipt-fix.js",
+            "size": 8834,
+            "hash": "c75e8421b1fb6eb2fbd23d4b31b8e0ff7834dae884a61683e1d60d4ac13fa173"
+        },
+        {
+            "type": "file",
+            "name": "status-column-hide.js",
+            "size": 5928,
+            "hash": "db9f979cd0d4fbd923175a53a8641de4714ebcd1afc9849004878da9aca9f0f1"
+        },
+        {
+            "type": "file",
+            "name": "sw.js",
+            "size": 3310,
+            "hash": "1b5476330348fab573ea085769d2dc82e176bae5b27aa4badacbd0e98f72e113"
+        },
+        {
+            "type": "file",
+            "name": "api/.htaccess",
+            "size": 295,
+            "hash": "c7139a8e8d61f3f2fde223792372a2c524eaaa4cb76722e0388f320fa3bc00d0"
+        },
+        {
+            "type": "folder",
+            "name": "api/auth"
+        },
+        {
+            "type": "folder",
+            "name": "api/config"
+        },
+        {
+            "type": "folder",
+            "name": "api/dashboard"
+        },
+        {
+            "type": "file",
+            "name": "api/index.php",
+            "size": 2365,
+            "hash": "8377e4a868af29649a0b69994c717d3924b7c5c96319e49ac5954e191fc3511b"
+        },
+        {
+            "type": "folder",
+            "name": "api/items"
+        },
+        {
+            "type": "folder",
+            "name": "api/receipt"
+        },
+        {
+            "type": "folder",
+            "name": "api/reports"
+        },
+        {
+            "type": "folder",
+            "name": "api/settings"
+        },
+        {
+            "type": "folder",
+            "name": "api/transactions"
+        },
+        {
+            "type": "folder",
+            "name": "api/users"
+        },
+        {
+            "type": "folder",
+            "name": "api/thermal"
+        },
+        {
+            "type": "file",
+            "name": "assets/index-BvrwU59C.css",
+            "size": 4431,
+            "hash": "954cd0bf518b1ab2f1a4336398c43d1231c60528f406fe584cc31e80d2ca1b24"
+        },
+        {
+            "type": "file",
+            "name": "assets/index-C8Gnj3qQ.js",
+            "size": 267486,
+            "hash": "c2c55e8a3c0176c63f7c298052299a634d9728bbcad219dfca5d170a9a70ec69"
+        },
+        {
+            "type": "file",
+            "name": "js/usb-thermal-printer.js",
+            "size": 15016,
+            "hash": "901b403b65e6c4d01e141d853d84b7abd2760c9623c2a685a15273fa7aaa9b45"
+        },
+        {
+            "type": "file",
+            "name": "migrations/001_add_item_status.sql",
+            "size": 743,
+            "hash": "a63384ad94c152e24cb24fd4dbfe9a9e401bbd9d7010a8f7f782139d5aa46ae7"
+        },
+        {
+            "type": "file",
+            "name": "api/auth/change-password.php",
+            "size": 2429,
+            "hash": "cffc4357610904e71a9f861f2b9a516990c5ae148172b879be990c627b396b29"
+        },
+        {
+            "type": "file",
+            "name": "api/auth/login.php",
+            "size": 2102,
+            "hash": "52febad4f53982147e6ff86e8a7636fe44e15d6f54d9c22b31e7551653f9d5ea"
+        },
+        {
+            "type": "file",
+            "name": "api/config/config.example.php",
+            "size": 1067,
+            "hash": "b8613079a71d99170549dd8afc6def004bc4ff3d8ae283299c09e1cffb96775a"
+        },
+        {
+            "type": "file",
+            "name": "api/config/config.php",
+            "size": 736,
+            "hash": "59af09e2e0dadb2c60e19d1dcd41a81bc77f8c876a4bf5a4b3997d13706902b5"
+        },
+        {
+            "type": "file",
+            "name": "api/config/database.php",
+            "size": 2078,
+            "hash": "5c8a9ff55bda5e428bd75e66579a2b2f7f2143c6f4f31b72eefe0a3ee45d2fea"
+        },
+        {
+            "type": "file",
+            "name": "api/config/jwt.php",
+            "size": 4056,
+            "hash": "bc9f278f3df3ac44802541c1767e60166f6f7ee795c7aa7e79d01d6d4b680975"
+        },
+        {
+            "type": "file",
+            "name": "api/dashboard/index.php",
+            "size": 5685,
+            "hash": "c3b4598e49ccc7851a7cf6a52e4aa6dab16b032efdae9354c70ae7ff85c5dc55"
+        },
+        {
+            "type": "file",
+            "name": "api/items/index.php",
+            "size": 6155,
+            "hash": "57c3fcc6da0731d006dad3c40cae41b466f80f6a582d76bd082c25fa9abb9123"
+        },
+        {
+            "type": "file",
+            "name": "api/receipt/index.php",
+            "size": 3266,
+            "hash": "4393e4a08f5ec6ea87dc4b42a2bea36d49bdc0fc3b37c024cdb8262c65b68670"
+        },
+        {
+            "type": "file",
+            "name": "api/reports/index.php",
+            "size": 5802,
+            "hash": "3476ceae013852d10f38b0859dc75b781585f5bdfc386daf6d6d10246df5f33b"
+        },
+        {
+            "type": "file",
+            "name": "api/settings/index.php",
+            "size": 3850,
+            "hash": "e222c630305d74f4194e264b02e3d4c2c4d3a5e3799bb44b8efac01acffbc090"
+        },
+        {
+            "type": "file",
+            "name": "api/transactions/index.php",
+            "size": 5275,
+            "hash": "e7462a07f6e480e439208e5427e7781b6a25ffd3465754160602cf293119e1e6"
+        },
+        {
+            "type": "file",
+            "name": "api/users/index.php",
+            "size": 3893,
+            "hash": "4db9eec032ec572071c271942dad0e92a9c6683f9b1ceba4b7d512bb873ec9cb"
+        },
+        {
+            "type": "file",
+            "name": "api/thermal/escpos.php",
+            "size": 7701,
+            "hash": "36af70aba3cf862c026965bd194f4c8f874c6c05182bc96a406d4da998a95a3a"
+        },
+        {
+            "type": "file",
+            "name": "api/thermal/print.php",
+            "size": 5879,
+            "hash": "c1bc56e844ad034bfd7fdd1a0d1ebab49e3f165a99419b722950d2ce13846e05"
+        }
+    ]
+}
